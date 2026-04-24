@@ -1,0 +1,294 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  background: #242222;
+  font-family: 'Inter', sans-serif;
+  color: #3b1f0f;
+}
+
+/* WRAPPER */
+.wrapper {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #f3eee8;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  padding: 100px 60px 60px;
+  border-bottom: 2px solid #3b1f0f;
+  text-align: center;
+}
+
+.title-bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 180px;
+  font-family: 'Playfair Display', serif;
+  color: #3b1f0f;
+  opacity: 0.3;
+}
+
+.sub-main {
+  position: absolute;
+  top: 160px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Ballet', cursive;
+  font-size: 28px;
+}
+
+.avatar {
+  height: 380px;
+  border-radius: 20px;
+  margin-top: 80px;
+}
+
+.star {
+  position: absolute;
+  width: 40px;
+  top: 60px;
+  right: 50px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.box {
+  border: 1px solid #3b1f0f;
+  padding: 25px;
+  min-height: 200px;
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.about img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* PACKAGES */
+.packages {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pkg-img {
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+}
+
+/* EXPERIENCE */
+.exp {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.exp img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* SERVICES */
+.what {
+  font-family: 'Puppies Play', cursive;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.service-item img {
+  width: 40px;
+}
+
+/* WORKS */
+.works-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.works-row img {
+  width: 90px;
+  height: 130px;
+  object-fit: cover;
+}
+
+/* SOCIAL */
+.social {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.social-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.social-icon {
+  width: 40px;
+  margin-bottom: 5px;
+}
+
+.count {
+  font-weight: 600;
+}
+
+.qr img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+/* TEXT */
+.desc {
+  text-align: right;
+  margin-left: 40px;
+}
+
+.light {
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+/* ========================= */
+/* 📱 MOBILE VERSION */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .wrapper {
+    margin: 10px;
+  }
+
+  /* GRID → 1 колонка */
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .title-bg {
+    position: static;
+    transform: none;
+    font-size: 70px;
+  }
+
+  .sub-main {
+    position: static;
+    transform: none;
+    margin-top: 10px;
+  }
+
+  .avatar {
+    height: auto;
+    max-width: 220px;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .star {
+    display: none;
+  }
+
+  /* ABOUT */
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about img {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* PACKAGES */
+  .packages {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .pkg-img {
+    width: 80px;
+    height: auto;
+  }
+
+  /* EXPERIENCE */
+  .exp {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  /* SERVICES */
+  .service-item {
+    justify-content: center;
+  }
+
+  /* WORKS */
+  .works-row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .works-row img {
+    width: 70px;
+    height: 100px;
+  }
+
+  /* SOCIAL */
+  .social {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* TEXT */
+  .desc {
+    text-align: center;
+    margin-left: 0;
+  }
+
+  /* BOX */
+  .box {
+    padding: 15px;
+  }
+}
